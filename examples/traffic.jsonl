@@ -1,0 +1,30 @@
+{"id": "g1", "category": "greeting", "prompt": "hi there"}
+{"id": "g2", "category": "greeting", "prompt": "good morning!"}
+{"id": "g3", "category": "greeting", "prompt": "hey, thanks for the help"}
+{"id": "g4", "category": "greeting", "prompt": "hello"}
+{"id": "g5", "category": "greeting", "prompt": "thank you so much"}
+{"id": "e1", "category": "extraction", "prompt": "Extract the full name and email from: Jane Doe can be reached at jane@example.com."}
+{"id": "e2", "category": "extraction", "prompt": "Pull out the ticket id and priority from this line: [BUG-4821] high priority login failure."}
+{"id": "e3", "category": "extraction", "prompt": "Extract every phone number from the paragraph below and list them one per line.", "system": "You are a data extraction service."}
+{"id": "e4", "category": "extraction", "prompt": "Read this invoice text and return a JSON object with fields total, currency and due_date. It must be valid JSON that conforms to the schema.", "system": "Respond with a JSON object that matches the schema."}
+{"id": "e5", "category": "extraction", "prompt": "Extract the contract parties, effective date, and term into a JSON object; strict JSON only, no prose.", "system": "Return json that conforms to the schema."}
+{"id": "e6", "category": "extraction", "prompt": "Summarize the return policy in one short sentence."}
+{"id": "r1", "category": "reasoning", "prompt": "Explain step by step why quicksort has average time complexity O(n log n), and derive where the recursion depth comes from."}
+{"id": "r2", "category": "reasoning", "prompt": "Compare the trade-offs between a microservices architecture and a monolith for a five-person startup, and justify a recommendation."}
+{"id": "r3", "category": "reasoning", "prompt": "Prove that the square root of 2 is irrational. Walk through each step of the proof by contradiction."}
+{"id": "r4", "category": "reasoning", "prompt": "Analyze the pros and cons of optimistic versus pessimistic locking in a distributed database, and reason through which to use for a high-contention counter."}
+{"id": "r5", "category": "reasoning", "prompt": "Reason through whether we should shard our users table by user id or by region, considering hot partitions."}
+{"id": "r6", "category": "reasoning", "prompt": "Why does adding a database index sometimes slow down writes? Explain the trade-off."}
+{"id": "r7", "category": "reasoning", "prompt": "Think through the failure modes of a retry-with-exponential-backoff strategy and how to avoid a thundering herd."}
+{"id": "c1", "category": "codegen", "prompt": "Fix the off-by-one bug in this function:\n```python\ndef last(items):\n    return items[len(items)]\n```"}
+{"id": "c2", "category": "codegen", "prompt": "Write a Python function that merges two already-sorted lists into one sorted list."}
+{"id": "c3", "category": "codegen", "prompt": "Refactor this to be thread-safe and avoid the race condition:\n```python\ncounter = 0\ndef bump():\n    global counter\n    counter += 1\n```"}
+{"id": "c4", "category": "codegen", "prompt": "Generate a regex that validates an IPv4 address and explain each part."}
+{"id": "c5", "category": "codegen", "prompt": "Implement an async function in Python that fetches three URLs concurrently with asyncio and returns their status codes.\n```python\nimport asyncio\n```"}
+{"id": "c6", "category": "codegen", "prompt": "Write a SQL query that returns the top 5 customers by total order value in the last 30 days."}
+{"id": "t1", "category": "tooluse", "prompt": "Book a meeting with the design team for Thursday afternoon.", "tools": true}
+{"id": "t2", "category": "tooluse", "prompt": "What is the current weather in Austin?", "tools": true}
+{"id": "t3", "category": "tooluse", "prompt": "Create a Jira ticket for the flaky checkout test and assign it to me.", "tools": true}
+{"id": "t4", "category": "tooluse", "prompt": "Search the docs and tell me how to rotate an API key.", "tools": true}
+{"id": "t5", "category": "tooluse", "prompt": "Send a Slack message to the on-call channel summarizing the incident.", "tools": true}
+{"id": "t6", "category": "tooluse", "prompt": "Look up order 88213 and email the customer a shipping update.", "tools": true}

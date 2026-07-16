@@ -1,0 +1,27 @@
+{
+  "tiers": [
+    {
+      "name": "small",
+      "model": "claude-haiku-4-5-20251001",
+      "max_score": 0.22,
+      "max_input_tokens": 16000
+    },
+    {
+      "name": "medium",
+      "model": "claude-sonnet-5",
+      "max_score": 0.55,
+      "max_input_tokens": 200000
+    },
+    {
+      "name": "large",
+      "model": "claude-opus-4-8",
+      "max_score": 1.01,
+      "max_input_tokens": 1000000
+    }
+  ],
+  "overrides": {
+    "force_large_on_tools": true,
+    "force_large_on_json_schema": true,
+    "force_small_on_greeting": true
+  }
+}
